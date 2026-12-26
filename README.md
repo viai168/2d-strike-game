@@ -2,7 +2,7 @@
 
 A top-down **Counter-Terrorist vs Terrorist** shooter built with **Godot 4.3 (GDScript)**.
 Play offline against smart bots, or with up to **10 players over your local Wi-Fi (LAN)**,
-with no internet connection needed. Runs on PC and Android (landscape, mouse or touch).
+with no internet connection needed. Runs on PC and Android (landscape, mouse or touch),
 
 * Art: the two art sheets are sliced into PNGs in `assets/sprites` and used across the game: the 22 gun sprites (kill feed, HUD weapon slots, buy menu), grenade, molotov and C4 icons, HUD and touch-button icons, team badges, menu buttons whose label matches the art, emote silhouettes, rarity badges, rifle skin previews, casings, tracer heads, explosion and wall-dust effects, crates and debris on the 2D maps, and drifting leaves and snow on the menu. Each falls back to the code drawing if its file is missing. Sounds and music are synthesised at start-up.
 * Renderer: **GL Compatibility** (OpenGL ES 3), so it runs on low-end Android devices.
